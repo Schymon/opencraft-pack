@@ -78,7 +78,6 @@ resourcepacks/beautiful-enchanted-books.pw.toml  # eigene Bilder für verzaubert
 mods/rustling-leaves.pw.toml  # Blätter bewegen sich beim Durchlaufen, kostet FPS
 
 # --- Mod-Wünsche Welle 2 (2026-12-15): nur Optik und Bedienung
-mods/shadow-drop.pw.toml  # Schatten unter Items in Menüs
 mods/centered-crosshair.pw.toml  # Fadenkreuz exakt mittig
 mods/raised.pw.toml  # Hotbar und HUD anheben
 mods/touch-and-motion.pw.toml  # Spieler-Animationen beim Anfassen und Benutzen (CurseForge)

@@ -1026,11 +1026,6 @@ hash = "7c4870c468bf1d49c51d0e2a319bc9ac856f4898bcb14531f1990d0e3b543589"
 metafile = true
 
 [[files]]
-file = "mods/shadow-drop.pw.toml"
-hash = "edffe14f60c8088cc12eaed1ce4a012ca309ded420279400f1d2b29fcd9746b6"
-metafile = true
-
-[[files]]
 file = "mods/shogi.pw.toml"
 hash = "7dce4255d013864163503866db2a902f7071d64ef184c3d40189c1ac9641a7f2"
 metafile = true
