@@ -23,12 +23,9 @@ config/euphoria_patcher/  # Config von Euphoria Patches
 mods/voxy.pw.toml  # LOD-Fernsicht, der teuerste Teil nach den Shadern
 mods/opencraft-voxy-quiet-1.0.0.jar  # eigener Mini-Mod nur für Voxy
 mods/bobby.pw.toml  # hält Chunks jenseits der Server-Sichtweite im Speicher
-mods/nvidium.pw.toml  # nur NVIDIA, Beta, braucht große Sichtweiten
 mods/voxy-server-side.pw.toml  # schickt LOD-Daten an Voxy; registriert nichts, der Beitritt braucht sie nicht (statisch geprüft)
 config/voxy-config.json  # Config von Voxy
 config/modpack_defaults/config/voxy-config.json  # Erststart-Werte von Voxy
-config/nvidium-config.json  # Config von Nvidium
-config/modpack_defaults/config/nvidium-config.json  # Erststart-Werte von Nvidium
 config/bobby.conf  # Config von Bobby
 
 # --- Öffnen-Animationen (im Hauptpack, in Lite nicht)
@@ -49,7 +46,6 @@ mods/particle-rain.pw.toml  # Regen und Schnee als Partikel
 mods/cave-dust-rethinking.pw.toml  # Staubpartikel in Höhlen
 mods/better-smoke.pw.toml  # aufwendiger Lagerfeuerrauch
 mods/make_bubbles_pop.pw.toml  # Blaseneffekte
-mods/presence-footsteps.pw.toml  # aufwendige Schrittgeräusche
 mods/lambdynamiclights.pw.toml  # dynamisches Licht kostet Chunk-Neubauten
 mods/polytone.pw.toml  # Farben und Lichteffekte für Resourcepacks; kein verbleibendes Pack braucht es
 mods/opencraft-polytone-fix-1.0.0.jar  # eigener Mini-Mod nur für Polytone
@@ -78,8 +74,6 @@ config/e4mc/  # Config von e4mc
 config/c2me.toml  # Config von C2ME
 
 # --- Mod-Wünsche 2026-12-15, nur Optik (Olaf's und 3D Maps bleiben: der Server verlangt sie)
-mods/punchymoves.pw.toml  # Spieler-Animationen in der dritten Person (Beta)
-resourcepacks/fluid-foolish.pw.toml  # Animationen für Punchy! Moves, ohne Punchy sinnlos
 resourcepacks/beautiful-enchanted-books.pw.toml  # eigene Bilder für verzauberte Bücher
 mods/rustling-leaves.pw.toml  # Blätter bewegen sich beim Durchlaufen, kostet FPS
 

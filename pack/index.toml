@@ -98,14 +98,6 @@ file = "config/coolrain.json"
 hash = "2d4fb0ac46c663910665cc022121de11c7ceab123ed5cfa885cea8b828e43958"
 
 [[files]]
-file = "config/do_a_barrel_roll-client.json"
-hash = "979e8d79ab6f2860180fc72aa950dbc12dc08351b14ba40161fa49c20cc0b77a"
-
-[[files]]
-file = "config/do_a_barrel_roll-server.json"
-hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
-
-[[files]]
 file = "config/e4mc/e4mc.toml"
 hash = "d5eae891d3f22d57f8de6c71458da8d6b49370ac21efb5a4349469efb7dbf9fe"
 
@@ -294,10 +286,6 @@ file = "config/modpack_defaults/config/minihud.json"
 hash = "e7d3077bd4a90b183f03aed5681d965f2542fcfce5d7116cdc5dd138157c0f08"
 
 [[files]]
-file = "config/modpack_defaults/config/nvidium-config.json"
-hash = "7d37e81b481100b746a8a62311ef1911cbe7796028ddcc19705a0ad5d00ff38e"
-
-[[files]]
 file = "config/modpack_defaults/config/peek/peek.properties"
 hash = "324a5597ad4ab13c792a3e286370b69519228528cc41eebc99620dfe61bc7871"
 
@@ -312,10 +300,6 @@ hash = "99d691a2d62e5874928523f5dbdd3d61334bacb85e994147d58071e841afa273"
 [[files]]
 file = "config/moremousetweaks.json"
 hash = "f3e24a9f15d373a9181b80aed2b92fd721f05e488457e0fc6465b521eee17ffc"
-
-[[files]]
-file = "config/nvidium-config.json"
-hash = "7d37e81b481100b746a8a62311ef1911cbe7796028ddcc19705a0ad5d00ff38e"
 
 [[files]]
 file = "config/particlerain/config.json"
@@ -655,11 +639,6 @@ hash = "b626a78f6f4216645bab952058cfa69cc3a29acad916ee7d620970813d8cb09d"
 metafile = true
 
 [[files]]
-file = "mods/do-a-barrel-roll.pw.toml"
-hash = "42b5fcf813dc48fb3c389927288daa12256c613a48df392c79841d933c459f40"
-metafile = true
-
-[[files]]
 file = "mods/dungeons-and-taverns.pw.toml"
 hash = "769d23f88efc89fa454620d53716fe19ee090421818daffed5ba21676e874af2"
 metafile = true
@@ -930,11 +909,6 @@ hash = "682a716c19937ef37283af76b1add4075917ba667bc08c8f1d07db65c88707b2"
 metafile = true
 
 [[files]]
-file = "mods/nvidium.pw.toml"
-hash = "a56f2d77bd25309bbdc032d95a4dadcc6be31238279a6120172198c5a9bdf2a0"
-metafile = true
-
-[[files]]
 file = "mods/olafs-relatively-placed-blocks.pw.toml"
 hash = "c5ade27946967dde04304d8ca99e7b3852f72205d153b552a4ca32df44842c75"
 metafile = true
@@ -982,18 +956,8 @@ hash = "b83af97b0bf32365cf2a6dc10c48390ba55863f687f4b12b2debb4d12e7fd71a"
 metafile = true
 
 [[files]]
-file = "mods/presence-footsteps.pw.toml"
-hash = "279d7c9d5c8f3c2ba00181c7be8b4de3d6f51174301cb9eff632db1cb34a5477"
-metafile = true
-
-[[files]]
 file = "mods/prickle.pw.toml"
 hash = "5b28d08bc464b988daafde0826385124a2c8818a3ac49af8a963d44f55457822"
-metafile = true
-
-[[files]]
-file = "mods/punchymoves.pw.toml"
-hash = "1fbf2ae877574d1f85de5cba504519a9db35536a076a1deeafc87c5d0b96299a"
 metafile = true
 
 [[files]]
@@ -1292,11 +1256,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/fancy-crops.pw.toml"
 hash = "43bf7103961332b7032ccb9193aca3874266a0a528830113037a29bcbc697eb9"
-metafile = true
-
-[[files]]
-file = "resourcepacks/fluid-foolish.pw.toml"
-hash = "34310e2f6a23826bbfd594f157ba8dfa2d9b2baeb1c1e85bf1f959ad0f559b7b"
 metafile = true
 
 [[files]]
