@@ -12,6 +12,8 @@ Custom deletions for this fork. These are removed from `pack/` and will no longe
 | Nvidium | `mods/nvidium.pw.toml` | `nvidium-0.4.4-beta7-26.3.jar` |
 | Presence Footsteps | `mods/presence-footsteps.pw.toml` | `PresenceFootsteps-1.14.0+26.3.jar` |
 | Shadow Drop | `mods/shadow-drop.pw.toml` | `shadowdrop-3.0.4+26.3-fabric.jar` |
+| Better Combat | `mods/better-combat.pw.toml` | `bettercombat-fabric-3.2.2+26.3.jar` |
+| Player Animation Library (Better Combat dependency) | `mods/player-animation-library.pw.toml` | `PlayerAnimationLibMerged-1.3.0+mc.26.x.jar` |
 
 ## Configs
 
