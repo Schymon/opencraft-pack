@@ -29,7 +29,6 @@ config/modpack_defaults/config/voxy-config.json  # Erststart-Werte von Voxy
 config/bobby.conf  # Config von Bobby
 
 # --- Öffnen-Animationen (im Hauptpack, in Lite nicht)
-mods/fwa.pw.toml  # Leistung, Bighead 16:33
 
 # --- Tier-Animationen
 resourcepacks/fresh-animations.pw.toml  # bewegte Tiermodelle
