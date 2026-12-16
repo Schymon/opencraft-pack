@@ -32,7 +32,7 @@ particles:1
 reducedDebugInfo:false
 renderClouds:"false"
 cloudRange:32
-renderDistance:8
+renderDistance:16
 simulationDistance:5
 screenEffectScale:1.0
 vignette:true
@@ -64,7 +64,7 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["serilum_mod_translations","vanilla","continuity:default","continuity:glass_pane_culling_fix","file/Minimal Armor v2.zip","file/No Player Helmets v6.zip","file/enchant-icons-26.2-v1.3.zip","file/Redstone Tweaks 2.5.6.zip","file/Recolourful Containers 3.1.4 (1.19.4+).zip","file/Fancy Crops v1.4.zip","file/01 - Xtr3am Totem Cycle.zip","file/Connected-Paths 26.2-26.3 v3.1.1.zip","file/Enchantment Glows v1.13.zip","file/qrafty's-capitalized-font-4.1.zip","black_icons","chesttracker:darkmode_texture","classic_icons","clientsort:clientsort-dark-mode","flat_shulker_icons","subtle_effects:biome_color_water_particles","white_icons"]
+resourcePacks:["serilum_mod_translations","vanilla","continuity:default","continuity:glass_pane_culling_fix","file/Minimal Armor v2.zip","file/No Player Helmets v6.zip","file/enchant-icons-26.2-v1.3.zip","file/Redstone Tweaks 2.5.6.zip","file/Recolourful Containers 3.1.4 (1.19.4+).zip","file/Fancy Crops v1.4.zip","file/01 - Xtr3am Totem Cycle.zip","file/Connected-Paths 26.2-26.3 v3.1.1.zip","file/Enchantment Glows v1.13.zip","file/Fluid & Foolish 1.0.1.zip","file/qrafty's-capitalized-font-4.1.zip","black_icons","chesttracker:darkmode_texture","classic_icons","clientsort:clientsort-dark-mode","flat_shulker_icons","subtle_effects:biome_color_water_particles","white_icons"]
 incompatibleResourcePacks:[]
 lang:de_de
 chatVisibility:0

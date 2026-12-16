@@ -202,6 +202,17 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Complementary Shaders - Reimagined](https://modrinth.com/project/complementary-reimagined) | r5.9.3 | Client |  | Preserving the elements of Minecraft with exceptional quality, detail, and performance. |
 | [Complementary Shaders - Unbound](https://modrinth.com/project/complementary-unbound) | r5.9.3 | Client |  | Transforming the visuals of Minecraft with exceptional quality, detail, and performance. |
 
+Shader-Vorgaben (2026-12-15): Iris wählt per `config/iris.properties` das Zip, ab Werk aus (Taste K). Seine Einstellungen
+liest Iris aus `shaderpacks/<Zip-Name>.txt`, also `ComplementaryReimagined_r5.9.3.zip.txt` und
+`ComplementaryUnbound_r5.9.3.zip.txt`. Beide sind die frühere OpenCraft-Vorgabe („… + EP + OpenCraft.txt“, die nie
+griff, weil kein Shaderpack so hieß), ohne die Optionen, die es nur mit Euphoria Patches gibt, und mit den
+Qualitätsreglern auf Standard der Shader (Schatten 2, kein farbiges Licht, Lichtstrahlen, Details und Wolken 2, kein
+anisotroper Filter, keine World-Space-Spiegelungen), Schattenweite 128 statt 256, ohne Umrisslinien an den
+Blockkanten (`WORLD_OUTLINE`, Shader-Standard aus; Bighead wollte sie weg). Im Index `preserve = true`: Sie kommt nur
+zu Spielern, die noch keine eigene Datei haben, und überschreibt keine eigenen Shader-Einstellungen.
+Bei einer neuen Complementary-Version heißt das Zip anders: Dann die Dateien umbenennen.
+`iris.properties` bleibt bewusst unverändert: Jede Änderung daran schaltet bei allen die Shader wieder aus.
+
 ## Nur auf dem Server (26, kommt in `MODRINTH_PROJECTS`)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
@@ -328,15 +339,17 @@ voxy-server-side:ETxYoOtv
     dieselbe Datei wie am Server. Sie wirkt erst beim nächsten Spielstart und muss auf beiden Seiten gleich sein, sonst
     passen die Registries nicht. Wird die Mod entfernt, werden geteilte Felder beim Laden zu Luft, ihr Inhalt ist weg.
   - **3D Maps** (Mod-ID `maps3d`) zeichnet Karten in Rahmen dreidimensional. Server und beide Packs: Die Mod hängt an
-    jeden Rahmen mit Karte drei Entity-Daten, ein Client ohne die Mod wird beim ersten solchen Rahmen getrennt. In Lite
-    zeichnet sie per Vorgabe flach (`maps3d-client.properties`, `renderingEnabled=false`); einschalten im Spiel unter
-    Optionen → 3D Maps.
+    jeden Rahmen mit Karte drei Entity-Daten, ein Client ohne die Mod wird beim ersten solchen Rahmen getrennt. Seit
+    2026-12-16 zeichnet sie auch in Lite dreidimensional (Bighead); ausschalten im Spiel unter Optionen → 3D Maps.
   - **Punchy! Moves** (Beta) mit dem Pflicht-Resourcepack **Fluid & Foolish**: Animationen in der dritten Person. Punchy
     nennt FA Player Extension als Konflikt, das deshalb nicht im Pack ist. Lizenz ARR.
   - **Beautiful Enchanted Books** (Resourcepack): eigenes Bild je Verzauberung über das Vanilla-Itemmodell, braucht kein
     CIT. In der Auswahl direkt über Enchant Icons, Enchantment Glows bleibt darüber (keine gemeinsamen Dateien).
   - **Rustling Leaves**: Blätter fallen und lassen sich durchwaten, nur Client. Läuft mit Fabric API und Forge Config API
     Port, die schon im Pack sind.
+    Seit 2026-12-15 abends abgeschaltet (Bighead nach dem Client-Test: zu viel Laub am Boden), die Mod bleibt drin:
+    `config/rustling_leaves-client.toml` mit `maxLeaves = 0` (laut Mod schaltet das sie ab), dazu kein Laubteppich,
+    keine Laubhaufen, Vanilla-Laubstreu bleibt flach, kein Rechen, kein Rascheln. Wieder an: die Datei aus dem Pack nehmen.
   - Punchy, Fluid & Foolish, Beautiful Enchanted Books und Rustling Leaves nicht in OpenCraft Lite (Optik, Leistung).
 - **Mod-Wünsche Welle 2 (2026-12-15, Bighead):**
   - **Having a Blast** von Profet, nur auf CurseForge: <https://www.curseforge.com/minecraft/mc-mods/having-a-blast>
@@ -379,7 +392,7 @@ packwiz-installer ersetzt eine Datei, wenn sich ihr Stand im Pack geändert hat,
 
 ## OpenCraft Lite
 
-Leichtes Pack für schwache Rechner: ohne Shader, LOD-Fernsicht und die meisten Effekte. Gleicher Server, gleiche Welt; am
+Leichtes Pack für schwache Rechner: ohne Shader, LOD-Fernsicht (Voxy) und die meisten Effekte. Gleicher Server, gleiche Welt; am
 Server ändert sich nichts. `pack-lite/` wird aus `pack/` erzeugt und nie von Hand geändert.
 
 ```bash
@@ -391,13 +404,20 @@ mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `p
 
 - **Verteilung:** eigene Prism-Starter-ZIP `OpenCraft Lite.zip` mit `…/main/pack-lite/pack.toml`, Speicher 1024 bis 3072 MB.
   Sie aktualisiert sich wie das Hauptpack bei jedem Start.
-- **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 37 Mods, 12 Resourcepacks (mit dem eigenen Ordner
-  `ji-afk-cinematic-local`), beide Shaderpacks und die Configs dazu. Mit der Zugabe MoreCulling 125 statt 161 Mods.
+- **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 36 Mods, 12 Resourcepacks (mit dem eigenen Ordner
+  `ji-afk-cinematic-local`), beide Shaderpacks und die Configs dazu. Mit der Zugabe MoreCulling 126 statt 161 Mods.
 - **Muss bleiben**, weil der Server sie verlangt: Olafs Relatively Placed Blocks samt `config/relativeblocks.json` und
-  3D Maps (siehe Abweichungen). 3D Maps zeichnet in Lite per Vorgabe flach.
+  3D Maps (siehe Abweichungen). 3D Maps zeichnet auch in Lite dreidimensional: `lite/dateien/config/maps3d-client.properties`
+  liegt direkt im Pack (nicht als Erststart-Vorgabe), damit Lite-Spieler mit der früheren flachen Vorgabe einmal
+  umgestellt werden; danach bleibt ihre eigene Wahl, bis sich die Datei im Pack ändert.
 - **Dazu:** MoreCulling 1.9.1 (`lite/dateien/mods/`). ModernFix selbst hat für Fabric 26.3 keine Fassung. MoreCulling
   1.9.1 läuft nur bis Sodium 0.9.2, ab 1.9.2 nur ab Sodium 0.9.3: Passt das nach einem Sodium-Update nicht mehr, bricht
   `lite-bauen.sh` ab.
+- **Abwählbar: Bobby** (Bighead 2026-12-16), Vorgabe an. Der Server schickt nur 10 Chunks weit; Bobby merkt sich
+  gesehene Gebiete und zeigt sie bei höherer Sichtweite weiter (bis 32, `config/bobby.conf` wie im Hauptpack).
+  `lite-bauen.sh` hängt an `mods/bobby.pw.toml` einen `[option]`-Block (`optional = true`, `default = true`). Ohne
+  Updater-Fenster (`-g`) übernimmt packwiz-installer die Vorgabe und holt Bobby samt Config (geprüft 2026-12-16 an einer
+  Kopie der Lite-Instanz).
 - **Bekannter Fehler, per Vorgabe umgangen (Bighead 2026-12-14):** MoreCulling rechnet bei Rahmen mit einer Position, die
   Fast Item Frames nicht einträgt. Blöcke in Rahmen verlieren Seitenflächen
   ([MoreCulling #424](https://github.com/FxMorin/MoreCulling/issues/424)); laut Jar-Code verschwinden je nach
@@ -408,12 +428,12 @@ mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `p
 - **Subtle Effects bleibt**, obwohl es Effekte sind: Es registriert Partikel und Sounds, die der Server abgleicht; ohne
   die Mod würde der Beitritt abgewiesen. Seine 84 Partikel schaltet `lite/sodium-extra-lite.json` ab (im Spiel wieder an
   unter Videoeinstellungen → Sodium Extra → Partikel). Die Liste stammt aus Version 1.15.3; neue Partikel nachtragen.
-- **Voreinstellungen nur beim ersten Start** (Mod Config Manager, `pack-lite/config/modpack_defaults/`): Sichtweite 8,
+- **Voreinstellungen nur beim ersten Start** (Mod Config Manager, `pack-lite/config/modpack_defaults/`): Sichtweite 16
+  (seit 2026-12-16 für Bobby; vorher 8, wer Lite schon gestartet hat, behält seinen Wert),
   Simulationsweite 5, Grafik wie „schnell“, weiche Beleuchtung an, Wolken aus, Partikel verringert, Entity-Schatten aus,
   Biom-Übergang 2, Mipmaps 2, 60 FPS, VSync; dazu Sodium und Sodium Extra. Werte: `lite/options-lite.txt`. MoreCulling:
   Rahmen-Renderer aus, sonst Vorgaben der Mod (`lite/dateien/config/modpack_defaults/config/moreculling.toml`; `version = 1`
-  muss bleiben, sonst rechnet die Mod die Reichweiten beim Start um). 3D Maps: Karten in Rahmen flach
-  (`lite/dateien/config/modpack_defaults/config/maps3d-client.properties`). Die Grafik
+  muss bleiben, sonst rechnet die Mod die Reichweiten beim Start um). Die Grafik
   steht als „Benutzerdefiniert“ da, weil Minecraft „Schnell“ bei jedem Start neu anwenden und die Werte überschreiben würde.
 - **Tasten** wie im Hauptpack, aber nur beim ersten Start: Lite hat keine `options.txt`, die der Updater überschreibt.
   Spätere Tastenänderungen in `pack/options.txt` erreichen nur neue Lite-Installationen.

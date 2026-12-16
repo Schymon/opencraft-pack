@@ -326,6 +326,10 @@ file = "config/rrls.toml"
 hash = "e640a0284af42c946e5495440466beae329f32f9b7aa068a9d1d51559b9624f8"
 
 [[files]]
+file = "config/rustling_leaves-client.toml"
+hash = "481d4e6d6692e0e6d5abddb12f6a4ddbd7eb5fa6e85c25c9d69f3699bb26da3c"
+
+[[files]]
 file = "config/scribble.client.json"
 hash = "49f2ca900240f2c3d831a682439d10083276256590b9c558cf13052f50286276"
 
@@ -921,6 +925,10 @@ file = "mods/opencraft-voxy-quiet-1.0.0.jar"
 hash = "9ce385a679594df3d75be1548f753cf9ce32616ca9f09e77cb537a3b77663e46"
 
 [[files]]
+file = "mods/opencraft-wegpunkte-1.0.0.jar"
+hash = "356cdcd12546311676b94dffa390613b49f729ebe16b9268d6c60a31a61ef4b5"
+
+[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "986c9c3754d1375073b73f52b6adae1af0b38a37d821ca58db8385e9d5adec49"
 metafile = true
@@ -1330,12 +1338,14 @@ hash = "08826168cb49a992d205c19cc31e34a54b7e8b00947db214dac00b2f3974db3e"
 metafile = true
 
 [[files]]
-file = "shaderpacks/CompReimagined_r5.9.3 + EP + OpenCraft.txt"
-hash = "6e38a181354536a6ecaaa76922f55577ef9e6e995edf434b47c08e1aa2e9b3c3"
+file = "shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt"
+hash = "bfe68deb3e04ece1961187a71c7d49011930035d1eb9c9fc70157219487f8921"
+preserve = true
 
 [[files]]
-file = "shaderpacks/CompUnbound_r5.9.3 + EP + OpenCraft.txt"
-hash = "d2475640839a977fadcfe7dcad88b836652d1ff5f133b898a886ec1d8ea3d57e"
+file = "shaderpacks/ComplementaryUnbound_r5.9.3.zip.txt"
+hash = "67bbf6ddd7a32907cf24c7f2f25219dd5fc2d2f0e2a90712037cf324fbb280af"
+preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

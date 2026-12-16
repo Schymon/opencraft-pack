@@ -1,0 +1,20 @@
+# OpenCraft-Vorgabe für Complementary Reimagined r5.9.3 (ohne Euphoria). Iris liest sie, weil iris.properties das Zip wählt.
+# Qualitätsregler auf Standard der Shader, Schattenweite 128, keine Umrisslinien (Bighead 2026-12-15). Im Pack preserve = true.
+ATM_COLOR_MULTS=true
+ATM_FOG_MULT=0.50
+ATM_MORNING_B=2.00
+ATM_NOON_B=2.00
+BORDER_FOG=false
+CAVE_FOG=false
+CLOUD_ALT1=332
+CONNECTED_GLASS_EFFECT=false
+EMISSIVE_LAPIS_BLOCK=true
+EMISSIVE_REDSTONE_BLOCK=true
+GLOWING_ARMOR_TRIM=true
+PIXELATED_AO=true
+PIXELATED_BLOCKLIGHT=true
+PIXELATED_SHADOWS=true
+VIGNETTE_R=false
+WATER_STYLE_DEFINE=1
+WAVING_LEAVES=false
+shadowDistance=128.0

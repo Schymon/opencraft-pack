@@ -46,6 +46,10 @@ file = "config/boatiview/client.toml"
 hash = "319ab349738524938d689e29c1d6ad4634a2dce2b1e876d35944b724de172d2c"
 
 [[files]]
+file = "config/bobby.conf"
+hash = "7b8ca233ee25d95db7ea4601b786d656f3f7569ddf129836ce7f8dbbe5eb8926"
+
+[[files]]
 file = "config/bundles_beyond.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
@@ -80,14 +84,6 @@ hash = "28eaff624c99a24e49882e5f56496a9e0f55e9a25e583e9313b0360494810b65"
 [[files]]
 file = "config/coolrain.json"
 hash = "2d4fb0ac46c663910665cc022121de11c7ceab123ed5cfa885cea8b828e43958"
-
-[[files]]
-file = "config/do_a_barrel_roll-client.json"
-hash = "979e8d79ab6f2860180fc72aa950dbc12dc08351b14ba40161fa49c20cc0b77a"
-
-[[files]]
-file = "config/do_a_barrel_roll-server.json"
-hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/eg_entity_outlines.json"
@@ -178,6 +174,10 @@ file = "config/malilib.json"
 hash = "adee40d01584c220005fe1a71a3c2ba0d0f1a8dd6302059b6a6051a247e41197"
 
 [[files]]
+file = "config/maps3d-client.properties"
+hash = "c53e8cadcc32f58d3be14ba74c331211ac3a3a90f625e57a327c3f885d8ecd96"
+
+[[files]]
 file = "config/midnightlib.json"
 hash = "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444"
 
@@ -222,10 +222,6 @@ file = "config/modpack_defaults/config/freecam.json"
 hash = "2b3245d89320e463a3894554d9f78d5e59cd643cd789182d4618c358108d506f"
 
 [[files]]
-file = "config/modpack_defaults/config/maps3d-client.properties"
-hash = "cb2d0391cfdef2e2320a619ca62ddede2047a34ddad049289e1fd0d385373f8a"
-
-[[files]]
 file = "config/modpack_defaults/config/minihud.json"
 hash = "e7d3077bd4a90b183f03aed5681d965f2542fcfce5d7116cdc5dd138157c0f08"
 
@@ -247,7 +243,7 @@ hash = "a254b8f531a8cef6ade6f1b860e80ee4cfbf5fb5905d0963c24b121c4f6518a2"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "1448825518083710d976ea6b80ed0177a65f6184b1209d09da0343b35ba8ad3f"
+hash = "04cf437cfaf356c83abf4af505f5b6e9f555d4548961292b98d19c69a2efad7e"
 
 [[files]]
 file = "config/moremousetweaks.json"
@@ -420,6 +416,11 @@ hash = "fe1a70074b24fe087e801bc2405d8e30eff06840c2073d88538b72f9ea7bbde0"
 metafile = true
 
 [[files]]
+file = "mods/bobby.pw.toml"
+hash = "d4ef78dbef6542e53177f58942e7ae8cdeb84201db0e0b08a9fa012a1de8e8cb"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-inspector.pw.toml"
 hash = "3250bbef8f56ee9f281b5f82c25ff2d7da658873cb33e3db6e84b231a358d0f5"
 metafile = true
@@ -522,11 +523,6 @@ metafile = true
 [[files]]
 file = "mods/diorama.pw.toml"
 hash = "b626a78f6f4216645bab952058cfa69cc3a29acad916ee7d620970813d8cb09d"
-metafile = true
-
-[[files]]
-file = "mods/do-a-barrel-roll.pw.toml"
-hash = "42b5fcf813dc48fb3c389927288daa12256c613a48df392c79841d933c459f40"
 metafile = true
 
 [[files]]
@@ -742,6 +738,10 @@ metafile = true
 [[files]]
 file = "mods/opencraft-biom-namen-1.0.0.jar"
 hash = "420d1fe318c79636bca190179197ab9ffe410cac91b695f1aa0f1a039086495f"
+
+[[files]]
+file = "mods/opencraft-wegpunkte-1.0.0.jar"
+hash = "356cdcd12546311676b94dffa390613b49f729ebe16b9268d6c60a31a61ef4b5"
 
 [[files]]
 file = "mods/peek.pw.toml"

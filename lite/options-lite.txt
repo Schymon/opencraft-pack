@@ -12,8 +12,8 @@ improvedTransparency:false
 weatherRadius:5
 maxAnisotropyBit:1
 textureFiltering:0
-# Plan §5
-renderDistance:8
+# Plan §5; Sichtweite 16 statt 8 (Bighead 2026-12-16): Der Server schickt 10 Chunks, darüber zeigt Bobby Gesehenes
+renderDistance:16
 simulationDistance:5
 ao:true
 renderClouds:"false"

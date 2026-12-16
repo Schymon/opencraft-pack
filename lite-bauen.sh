@@ -68,6 +68,19 @@ done < lite-ohne.txt
 # 2. Lite-eigene Dateien (z. B. zusätzliche Mods). Ohne solche Dateien gibt es den Ordner in Git nicht.
 [ ! -d lite/dateien ] || cp -a lite/dateien/. "$neu/"
 
+# 2b. Abwählbar in Lite: Bobby (Bighead 2026-12-16), Vorgabe an; ohne Updater-Fenster (-g) gilt die Vorgabe.
+#     Die Fassung kommt aus pack/mods/bobby.pw.toml.
+bobby=$neu/mods/bobby.pw.toml
+[ -f "$bobby" ] || fehler "mods/bobby.pw.toml fehlt in pack/ (oder steht in lite-ohne.txt)"
+! grep -q '^\[option\]' "$bobby" || fehler "mods/bobby.pw.toml hat schon einen [option]-Block"
+cat >> "$bobby" << 'EOF'
+
+[option]
+optional = true
+default = true
+description = "Fernsicht: zeigt Gebiete, die du schon gesehen hast, auch weiter als 10 Chunks. Dafür die Sichtweite im Spiel höher stellen. Kostet etwas FPS, Arbeitsspeicher und Plattenplatz."
+EOF
+
 # 3. Voreinstellungen nur beim ersten Start. Der Mod Config Manager kopiert config/modpack_defaults/ ins
 #    Spielverzeichnis, aber nur Dateien, die dort noch fehlen. Deshalb darf pack-lite/ dieselbe Datei nicht
 #    zusätzlich direkt mitbringen: Der Installer würde sie vorher anlegen und später überschreiben.

@@ -12,8 +12,8 @@ mods/irissearch.pw.toml  # Suche in den Iris-Menüs, ohne Iris sinnlos
 mods/euphoria-patches.pw.toml  # Aufsatz für die Complementary-Shader
 shaderpacks/complementary-reimagined.pw.toml  # Shaderpack
 shaderpacks/complementary-unbound.pw.toml  # Shaderpack
-shaderpacks/CompReimagined_r5.9.3 + EP + OpenCraft.txt  # Einstellungen zum Shaderpack
-shaderpacks/CompUnbound_r5.9.3 + EP + OpenCraft.txt  # Einstellungen zum Shaderpack
+shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt  # Einstellungen zum Shaderpack
+shaderpacks/ComplementaryUnbound_r5.9.3.zip.txt  # Einstellungen zum Shaderpack
 config/iris.properties  # Config von Iris
 config/iris-excluded.json  # Config von Iris
 config/irisSearchSettings.toml  # Config von Iris & Oculus Search
@@ -22,11 +22,9 @@ config/euphoria_patcher/  # Config von Euphoria Patches
 # --- Fernsicht und LOD
 mods/voxy.pw.toml  # LOD-Fernsicht, der teuerste Teil nach den Shadern
 mods/opencraft-voxy-quiet-1.0.0.jar  # eigener Mini-Mod nur für Voxy
-mods/bobby.pw.toml  # hält Chunks jenseits der Server-Sichtweite im Speicher
 mods/voxy-server-side.pw.toml  # schickt LOD-Daten an Voxy; registriert nichts, der Beitritt braucht sie nicht (statisch geprüft)
 config/voxy-config.json  # Config von Voxy
 config/modpack_defaults/config/voxy-config.json  # Erststart-Werte von Voxy
-config/bobby.conf  # Config von Bobby
 
 # --- Öffnen-Animationen (im Hauptpack, in Lite nicht)
 
@@ -75,6 +73,7 @@ config/c2me.toml  # Config von C2ME
 # --- Mod-Wünsche 2026-12-15, nur Optik (Olaf's und 3D Maps bleiben: der Server verlangt sie)
 resourcepacks/beautiful-enchanted-books.pw.toml  # eigene Bilder für verzauberte Bücher
 mods/rustling-leaves.pw.toml  # Blätter bewegen sich beim Durchlaufen, kostet FPS
+config/rustling_leaves-client.toml  # Config von Rustling Leaves (im Hauptpack abgeschaltet)
 
 # --- Mod-Wünsche Welle 2 (2026-12-15): nur Optik und Bedienung
 mods/centered-crosshair.pw.toml  # Fadenkreuz exakt mittig
