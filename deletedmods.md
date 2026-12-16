@@ -13,6 +13,7 @@ Custom deletions for this fork. These are removed from `pack/` and will no longe
 | Presence Footsteps | `mods/presence-footsteps.pw.toml` | `PresenceFootsteps-1.14.0+26.3.jar` |
 | Shadow Drop | `mods/shadow-drop.pw.toml` | `shadowdrop-3.0.4+26.3-fabric.jar` |
 | Fancy World Animations [FWA] | `mods/fwa.pw.toml` | `fwa+26.3-1.3.15.jar` |
+| OpenCraft Wegpunkte (Diorama-Addon) | `mods/opencraft-wegpunkte-1.0.0.jar` | `opencraft-wegpunkte-1.0.0.jar` |
 
 ## Configs
 
@@ -25,3 +26,4 @@ Custom deletions for this fork. These are removed from `pack/` and will no longe
 
 - Removed 2026-12-15 for the custom fork `Schymon/opencraft-pack`.
 - `pack/index.toml` and `pack/pack.toml` were updated accordingly.
+- OpenCraft Wegpunkte entfernt 2026-12-16 (Diorama-Addon aus Upstream-Commit 4216249). Auch Quelle `mods-src/diorama-wegpunkte/` entfernt.

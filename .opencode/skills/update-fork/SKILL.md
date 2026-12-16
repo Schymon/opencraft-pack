@@ -28,6 +28,7 @@ Documented in `deletedmods.md`. These files must NOT come back after the merge:
 | Presence Footsteps | `mods/presence-footsteps.pw.toml` |
 | Shadow Drop | `mods/shadow-drop.pw.toml` |
 | Fancy World Animations [FWA] | `mods/fwa.pw.toml` |
+| OpenCraft Wegpunkte (Diorama-Addon) | `mods/opencraft-wegpunkte-1.0.0.jar` (also `mods-src/diorama-wegpunkte/`) |
 
 Also removed: `config/do_a_barrel_roll-client.json`,
 `config/do_a_barrel_roll-server.json`, `config/nvidium-config.json`,
@@ -83,12 +84,12 @@ Add `upstream` if missing: `git remote add upstream https://github.com/Bigxxxhea
    for f in mods/punchymoves.pw.toml resourcepacks/fluid-foolish.pw.toml \
             mods/do-a-barrel-roll.pw.toml mods/nvidium.pw.toml \
             mods/presence-footsteps.pw.toml mods/shadow-drop.pw.toml \
-            mods/fwa.pw.toml; do
+            mods/fwa.pw.toml mods/opencraft-wegpunkte-1.0.0.jar; do
      [ -e "pack/$f" ] && echo "RE-ADDED: $f"
    done
    ```
 
-   Also check `grep -iE 'punchy|nvidium|fwa|presence|shadow|barrel|foolish' pack/index.toml`
+   Also check `grep -iE 'punchy|nvidium|fwa|presence|shadow|barrel|foolish|wegpunkte' pack/index.toml`
    returns nothing.
 
 6. Commit the merge, then report to the user: which conflicts occurred, how
@@ -124,6 +125,6 @@ export PACKWIZ=/tmp/packwiz-bin/packwiz
 - **Better Combat was removed then reverted** in the fork's history — it must
   stay present (`pack/mods/better-combat.pw.toml` and
   `pack/mods/player-animation-library.pw.toml`).
-- **Upstream commits add a new custom mini-mod** `mods-src/diorama-wegpunkte/`
-  with jar `pack/mods/opencraft-wegpunkte-1.0.0.jar` (also in Lite). This is
-  expected and should not be removed.
+- **OpenCraft Wegpunkte** (upstream commit 4216249) is a fork deletion too:
+  `mods-src/diorama-wegpunkte/` (source) and `pack/mods/opencraft-wegpunkte-1.0.0.jar`
+  (jar) are removed, so a future merge must not re-add them.

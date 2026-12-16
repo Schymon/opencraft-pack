@@ -1,9 +1,0 @@
-{
-	"schemaVersion": 1,
-	"id": "oc_test_helfer",
-	"version": "1.0.0",
-	"name": "OpenCraft Testhelfer (nur Test)",
-	"environment": "client",
-	"entrypoints": { "client": ["de.opencraft.wegpunktetest.Helfer"], "diorama": ["de.opencraft.wegpunktetest.Sicht"] },
-	"depends": { "fabric-lifecycle-events-v1": "*", "diorama": "*" }
-}

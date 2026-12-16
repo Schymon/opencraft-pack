@@ -740,10 +740,6 @@ file = "mods/opencraft-biom-namen-1.0.0.jar"
 hash = "420d1fe318c79636bca190179197ab9ffe410cac91b695f1aa0f1a039086495f"
 
 [[files]]
-file = "mods/opencraft-wegpunkte-1.0.0.jar"
-hash = "356cdcd12546311676b94dffa390613b49f729ebe16b9268d6c60a31a61ef4b5"
-
-[[files]]
 file = "mods/peek.pw.toml"
 hash = "fc55a57f2a3e5b3f044baf080829c9f5b26ed5eb98097532e845da6019a2f379"
 metafile = true

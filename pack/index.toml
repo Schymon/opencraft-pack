@@ -925,10 +925,6 @@ file = "mods/opencraft-voxy-quiet-1.0.0.jar"
 hash = "9ce385a679594df3d75be1548f753cf9ce32616ca9f09e77cb537a3b77663e46"
 
 [[files]]
-file = "mods/opencraft-wegpunkte-1.0.0.jar"
-hash = "356cdcd12546311676b94dffa390613b49f729ebe16b9268d6c60a31a61ef4b5"
-
-[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "986c9c3754d1375073b73f52b6adae1af0b38a37d821ca58db8385e9d5adec49"
 metafile = true
